@@ -1,0 +1,22 @@
+{
+  "name": "game-of-life",
+  "version": "1.0.0",
+  "description": "A simulation of Conway's Game of Life with both console and graphical interfaces.",
+  "main": "src/main.cpp",
+  "scripts": {
+    "build": "cmake . && make",
+    "run": "./game-of-life"
+  },
+  "dependencies": {
+    "sfml": "^2.5.1"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "game-of-life",
+    "simulation",
+    "conway",
+    "sfml"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
